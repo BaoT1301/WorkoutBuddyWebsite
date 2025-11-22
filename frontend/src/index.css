@@ -1,0 +1,125 @@
+/* google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&family=VT323&display=swap');
+
+/* layout */
+:root {
+  --primary: #1aac83;
+  --error: #e7195a;
+}
+
+body {
+  background: #f1f1f1;
+  margin: 0;
+  font-family: "Poppins";
+}
+
+header {
+  background: #fff;
+}
+
+header .container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header a {
+  color: #333;
+  text-decoration: none;
+}
+
+.pages {
+  max-width: 1400px;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+/* homepage layout section */
+.home {
+  display: grid; /* divides the page into a grid layout */
+  grid-template-columns: 3fr 1fr; /* main content takes 3 parts, sidebar takes 1 part */
+  gap: 100px; /* spacing between the two grid columns */
+}
+
+/* workout card container */
+.workout-details {
+  background: #fff; /* white card background */
+  border-radius: 4px; /* slightly rounded corners */
+  margin: 20px auto; /* adds spacing between each card */
+  padding: 20px; /* space inside the card */
+  position: relative; /* allows absolutely positioned elements inside */
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.05); /* subtle shadow for depth */
+}
+
+/* workout title */
+.workout-details h4 {
+  margin: 0 0 10px 0; /* space under the title */
+  font-size: 1.2em; /* slightly larger text */
+  color: var(--primary); /* primary theme color */
+}
+
+/* workout text body */
+.workout-details p {
+  margin: 0; /* removes default spacing */
+  font-size: 0.9em; /* slightly smaller text */
+  color: #555; /* medium gray text color */
+}
+
+/* delete icon or action button inside card */
+.workout-details span {
+  position: absolute; /* positioned relative to the card container */
+  top: 20px; /* distance from top of the card */
+  right: 20px; /* distance from right */
+  cursor: pointer; /* shows pointer cursor on hover */
+  background: #f1f1f1; /* light gray background for button */
+  padding: 6px; /* space around icon */
+  border-radius: 50%; /* circular button */
+  color: #333; /* dark text/icon color */
+}
+
+/* new workout form */
+
+/* Make label and input each take a full line (one under another) */
+label,
+input {
+  display: block;
+}
+
+/* Style for all input fields in the form */
+input {
+  padding: 10px;              /* space inside the input */
+  margin-top: 10px;           /* space above the input */
+  margin-bottom: 20px;        /* space below the input */
+  width: 100%;                /* input stretches to full width of container */
+  border: 1px solid #ddd;     /* light gray border */
+  border-radius: 4px;         /* slightly rounded corners */
+  box-sizing: border-box;     /* padding + border included inside the width */
+}
+
+/* Style for the button inside any form */
+form button {
+  background: var(--primary); /* use main theme color for button */
+  border: 0;                  /* remove default border */
+  color: #fff;                /* white text */
+  padding: 10px;              /* space inside button */
+  font-family: "Poppins";     /* match app font */
+  border-radius: 4px;         /* rounded button corners */
+  cursor: pointer;            /* show pointer cursor on hover */
+}
+
+/* Error message box below the form */
+div.error {
+  padding: 10px;                      /* space inside error box */
+  background: #ffefef;                /* light red background */
+  border: 1px solid var(--error);     /* red border using error color variable */
+  color: var(--error);                /* red text */
+  border-radius: 4px;                 /* rounded corners */
+  margin: 20px 0;                     /* space above and below error box */
+}
+
+input.error {
+  border: 1px solid var(--error);
+}
